@@ -1,3 +1,10 @@
+## Objectives
+
+- Promote awareness of Philippine cultural heritage.
+- Provide educational information about historical sites and traditions.
+- Create an accessible digital platform for cultural preservation.
+- Demonstrate web development skills through a real-world project.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
