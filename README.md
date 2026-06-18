@@ -15,6 +15,17 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
 
+## Features
+
+- Home Page
+- Cultural Heritage Information
+- Historical Landmarks Section
+- Image Gallery
+- Responsive Design
+- Navigation Menu
+- Contact Section
+
+
 ```js
 export default defineConfig([
   globalIgnores(['dist']),
