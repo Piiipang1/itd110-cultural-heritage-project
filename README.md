@@ -1,3 +1,9 @@
+## Overview
+
+The ITD110 Cultural Heritage Project is an educational website developed as a course requirement. The system aims to promote awareness and appreciation of Philippine cultural heritage through interactive content, historical information, images, and heritage site presentations.
+
+This project demonstrates the application of web development technologies in preserving and promoting cultural identity.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
